@@ -1,0 +1,11 @@
+deliveryId,vendorName,contractName,scheduledAt,actualAt,slaMinutes,payout
+D-1001,MediSupply Co,City General Hospital,2026-11-02T09:00,2026-11-02T09:20,30,50000.00
+D-1002,MediSupply Co,City General Hospital,2026-11-03T09:00,2026-11-03T10:15,30,42000.50
+D-1003,PharmaFast Ltd,St. Mary Hospital,2026-11-03T14:00,2026-11-03T14:30,15,75000.00
+D-1004,PharmaFast Ltd,St. Mary Hospital,2026-11-04T08:00,2026-11-04T08:10,15,31000.00
+D-1005,CareLogix,Apollo Care Centre,2026-11-04T11:00,2026-11-04T13:40,60,120000.00
+D-1006,CareLogix,Apollo Care Centre,2026-11-05T11:00,,60,64000.00
+D-1001,MediSupply Co,City General Hospital,2026-11-02T09:00,2026-11-02T09:20,30,50000.00
+D-1007,MediSupply Co,City General Hospital,,2026-11-06T10:00,30,28000.00
+D-1008,PharmaFast Ltd,St. Mary Hospital,2026-11-06T10:00,2026-11-06T10:05,30,-5000.00
+D-1009,CareLogix,Apollo Care Centre,2026-11-07T16:00,2026-11-07T16:45,30,88000.00
